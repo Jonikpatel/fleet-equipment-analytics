@@ -1,0 +1,8 @@
+check,problem_rows
+missing district,6
+duplicate work orders,15
+negative cost,8
+closed before opened,10
+open work orders,12
+work orders without equipment,0
+downtime exceeds scheduled,0

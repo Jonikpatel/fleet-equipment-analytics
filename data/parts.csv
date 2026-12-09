@@ -1,0 +1,47 @@
+part_id,category,unit_cost,lead_time_days,reorder_point,on_hand
+P001,Filters,22.03,50,19,12
+P002,Filters,58.92,33,23,13
+P003,Filters,14.24,33,19,32
+P004,Filters,84.4,14,18,39
+P005,Filters,17.49,36,18,36
+P006,Filters,85.97,14,18,19
+P007,Filters,60.51,53,17,38
+P008,Filters,51.89,26,22,39
+P009,Fluids and Lubricants,99.54,60,17,12
+P010,Fluids and Lubricants,36.56,21,16,9
+P011,Fluids and Lubricants,114.56,20,16,24
+P012,Fluids and Lubricants,81.49,43,18,38
+P013,Fluids and Lubricants,118.01,52,18,26
+P014,Fluids and Lubricants,137.71,36,15,12
+P015,Brakes,133.62,23,11,7
+P016,Brakes,234.1,36,10,4
+P017,Brakes,187.18,57,11,21
+P018,Brakes,144.71,38,12,28
+P019,Brakes,348.79,54,12,30
+P020,Brakes,106.35,53,11,16
+P021,Hydraulics,463.0,44,12,13
+P022,Hydraulics,148.16,21,12,14
+P023,Hydraulics,814.67,23,14,9
+P024,Hydraulics,201.11,30,13,32
+P025,Hydraulics,632.16,11,10,6
+P026,Hydraulics,819.17,17,12,16
+P027,Hydraulics,258.06,40,12,8
+P028,Tires,420.65,8,6,3
+P029,Tires,543.89,46,6,4
+P030,Tires,1020.21,32,6,7
+P031,Tires,842.76,47,5,12
+P032,Electrical,30.99,25,9,2
+P033,Electrical,81.74,7,8,13
+P034,Electrical,188.2,60,8,19
+P035,Electrical,270.32,53,7,11
+P036,Electrical,37.09,9,7,14
+P037,Electrical,325.29,10,8,8
+P038,Engine and Drivetrain,844.6,38,8,16
+P039,Engine and Drivetrain,864.1,23,9,12
+P040,Engine and Drivetrain,538.51,11,10,24
+P041,Engine and Drivetrain,205.32,8,8,7
+P042,Engine and Drivetrain,1199.18,52,9,6
+P043,Cutting Edges and Blades,161.23,41,7,12
+P044,Cutting Edges and Blades,199.57,46,7,8
+P045,Cutting Edges and Blades,124.68,14,5,1
+P046,Cutting Edges and Blades,591.62,39,6,2

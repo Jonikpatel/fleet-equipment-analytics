@@ -1,0 +1,8 @@
+equipment_type,units,avg_downtime_hrs_per_unit_month,availability_pct
+Motor Grader,33,39.8,77.4
+Dump Truck,157,38.3,78.2
+Loader,62,35.3,79.9
+Snow Plow,81,31.3,82.2
+Backhoe,53,28.2,83.9
+Mower Tractor,67,22.4,87.3
+Pickup Truck,147,13.9,92.1

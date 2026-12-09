@@ -1,0 +1,47 @@
+part_id,category,on_hand,reorder_point,lead_time_days,avg_monthly_usage,months_of_coverage,lead_time_months,at_risk
+P032,Electrical,2,9,25,5.8,0.3,0.8,1
+P045,Cutting Edges and Blades,1,5,14,3.1,0.3,0.5,1
+P016,Brakes,4,10,36,6.7,0.6,1.2,1
+P046,Cutting Edges and Blades,2,6,39,3.5,0.6,1.3,1
+P002,Filters,13,23,33,15.0,0.9,1.1,1
+P001,Filters,12,19,50,12.2,1.0,1.7,1
+P029,Tires,4,6,46,4.0,1.0,1.5,1
+P027,Hydraulics,8,12,40,7.5,1.1,1.3,1
+P042,Engine and Drivetrain,6,9,52,5.4,1.1,1.7,1
+P009,Fluids and Lubricants,12,17,60,11.3,1.1,2.0,1
+P025,Hydraulics,6,10,11,6.6,0.9,0.4,0
+P010,Fluids and Lubricants,9,16,21,10.1,0.9,0.7,0
+P028,Tires,3,6,8,3.5,0.9,0.3,0
+P023,Hydraulics,9,14,23,8.8,1.0,0.8,0
+P015,Brakes,7,11,23,7.0,1.0,0.8,0
+P041,Engine and Drivetrain,7,8,8,5.3,1.3,0.3,0
+P014,Fluids and Lubricants,12,15,36,9.4,1.3,1.2,0
+P037,Electrical,8,8,10,5.2,1.5,0.3,0
+P006,Filters,19,18,14,11.6,1.6,0.5,0
+P021,Hydraulics,13,12,44,7.7,1.7,1.5,0
+P022,Hydraulics,14,12,21,7.6,1.8,0.7,0
+P044,Cutting Edges and Blades,8,7,46,4.2,1.9,1.5,0
+P030,Tires,7,6,32,3.4,2.0,1.1,0
+P026,Hydraulics,16,12,17,7.6,2.1,0.6,0
+P039,Engine and Drivetrain,12,9,23,5.7,2.1,0.8,0
+P013,Fluids and Lubricants,26,18,52,12.0,2.2,1.7,0
+P011,Fluids and Lubricants,24,16,20,10.4,2.3,0.7,0
+P020,Brakes,16,11,53,6.8,2.3,1.8,0
+P035,Electrical,11,7,53,4.5,2.4,1.8,0
+P003,Filters,32,19,33,12.6,2.5,1.1,0
+P043,Cutting Edges and Blades,12,7,41,4.6,2.6,1.4,0
+P033,Electrical,13,8,7,4.9,2.7,0.2,0
+P008,Filters,39,22,26,14.0,2.8,0.9,0
+P036,Electrical,14,7,9,4.7,3.0,0.3,0
+P017,Brakes,21,11,57,6.8,3.1,1.9,0
+P005,Filters,36,18,36,11.4,3.2,1.2,0
+P012,Fluids and Lubricants,38,18,43,11.9,3.2,1.4,0
+P038,Engine and Drivetrain,16,8,38,5.0,3.2,1.3,0
+P004,Filters,39,18,14,11.8,3.3,0.5,0
+P007,Filters,38,17,53,11.1,3.4,1.8,0
+P018,Brakes,28,12,38,8.0,3.5,1.3,0
+P034,Electrical,19,8,60,5.2,3.7,2.0,0
+P031,Tires,12,5,47,3.1,3.8,1.6,0
+P040,Engine and Drivetrain,24,10,11,6.3,3.8,0.4,0
+P024,Hydraulics,32,13,30,8.2,3.9,1.0,0
+P019,Brakes,30,12,54,7.8,3.9,1.8,0

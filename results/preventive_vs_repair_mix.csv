@@ -1,0 +1,8 @@
+equipment_type,work_orders,preventive_pct,avg_preventive_cost,avg_repair_cost
+Motor Grader,143,42.7,1370.0,4580.0
+Dump Truck,824,44.4,871.0,2371.0
+Snow Plow,409,46.2,1100.0,3068.0
+Loader,332,46.7,1148.0,3729.0
+Backhoe,289,48.8,662.0,2098.0
+Mower Tractor,310,55.8,448.0,1176.0
+Pickup Truck,736,67.3,254.0,700.0
