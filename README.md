@@ -76,9 +76,9 @@ Star-style layout: `equipment` is the dimension, and `work_orders` and `status_l
 
 ```bash
 pip install -r requirements.txt
-python scripts/generate_data.py   # optional: regenerate the data
-python scripts/run_analysis.py    # runs the SQL and rebuilds results and charts
-python scripts/build_report.py    # rebuilds the executive report
+python scripts/generate_data.py    
+python scripts/run_analysis.py    
+python scripts/build_report.py    
 ```
 
 To open the full report:
