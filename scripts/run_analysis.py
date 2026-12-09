@@ -1,4 +1,4 @@
-"""Run the SQL files against the CSVs with DuckDB, save results and charts."""
+
 import re
 from pathlib import Path
 
