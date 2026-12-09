@@ -1,9 +1,4 @@
-"""Generate SYNTHETIC fleet equipment data for practice analytics.
 
-This is made-up data. It is not from, and does not represent, any real
-agency system. A few data quality problems are injected on purpose so the
-checks in sql/03_data_quality.sql have something to find.
-"""
 import numpy as np
 import pandas as pd
 
@@ -36,7 +31,7 @@ age_factor = 1 + (age - age.mean()) / 40
 
 months = pd.date_range("2024-01-01", "2026-09-01", freq="MS")
 
-# --- status_log: one row per equipment per month ---------------------------
+# one row per equipment per month 
 rows = []
 for i, e in equipment.iterrows():
     base = TYPES[e["equipment_type"]][1] * age_factor[i]
@@ -47,7 +42,7 @@ for i, e in equipment.iterrows():
         rows.append((e["equipment_id"], m.date(), sched, round(min(down, sched), 1)))
 status_log = pd.DataFrame(rows, columns=["equipment_id", "month_start", "scheduled_hours", "downtime_hours"])
 
-# --- work_orders -------------------------------------------------------------
+#  work_orders
 wo_rows = []
 wo_id = 1
 for i, e in equipment.iterrows():
