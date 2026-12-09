@@ -1,10 +1,4 @@
-"""Build the executive report as a multi-page PDF using matplotlib.
 
-Every number in the text is computed from results/*.csv, so the report updates
-if the data or queries change. Run scripts/run_analysis.py first.
-
-Output: reports/executive_report.pdf
-"""
 import textwrap
 from pathlib import Path
 
@@ -35,7 +29,7 @@ NAVY, RED, GREY, BG = "#1F3864", "#B23A48", "#8A94A6", "#F2F5FA"
 plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.right": False,
                     "font.family": "sans-serif", "figure.facecolor": "white"})
 
-# ---- insights and recommendations, computed from the data ----
+# computed from the data 
 worst_d, best_d = dist.iloc[0], dist.iloc[-1]
 worst_t, best_t = typ.iloc[0], typ.iloc[-1]
 top10 = conc.loc[conc["decile"] == 1, "pct_of_total_cost"].iloc[0]
@@ -131,7 +125,7 @@ def add_table(fig, x, y, w, h, df, headers, fontsize=8):
 
 pages = []
 
-# ---------- Page 1: KPIs and key insights ----------
+#  KPIs and key insights 
 fig = new_page()
 pages.append(fig)
 fig.add_artist(plt.Rectangle((0.05, 0.885), 0.90, 0.035, transform=fig.transFigure,
@@ -154,7 +148,7 @@ for i, (head, body) in enumerate(insights):
     y = wrap_text(fig, 0.05, y, f"{i + 1}. {head}", 0.90, fontsize=10, color=NAVY, bold=True, gap_after=0.004)
     y = wrap_text(fig, 0.075, y, body, 0.88, fontsize=9, gap_after=0.022)
 
-# ---------- Page 2: availability and cost charts ----------
+# availability and cost charts 
 fig = new_page()
 pages.append(fig)
 section(fig, 0.05, 0.955, "Availability and cost patterns")
@@ -189,7 +183,7 @@ ax.barh(c["equipment_type"], c["cost_per_unit"], color=NAVY)
 ax.set_title("Maintenance cost per unit, by type", fontsize=10, color=NAVY)
 ax.set_xlabel("Dollars")
 
-# ---------- Page 3: concentration, mix, outliers, data quality ----------
+# concentration, mix, outliers, data quality 
 fig = new_page()
 pages.append(fig)
 section(fig, 0.05, 0.955, "Cost concentration, maintenance mix, and data quality")
@@ -215,7 +209,7 @@ fig.text(0.53, 0.505, "Data quality checks", fontsize=10, fontweight="bold", col
 dq_df = R("data_quality_summary")
 add_table(fig, 0.53, 0.03, 0.42, 0.44, dq_df, ["Check", "Rows flagged"])
 
-# ---------- Page 4: parts, actions, method ----------
+# parts, actions, method 
 fig = new_page()
 pages.append(fig)
 section(fig, 0.05, 0.955, "Parts inventory, recommended actions, and method")
